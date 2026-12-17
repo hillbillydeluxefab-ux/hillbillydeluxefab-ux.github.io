@@ -43,8 +43,11 @@
 :root {
   --charcoal: #1b1b1b;
   --panel: #242424;
-  --rust: #c4511c;
-  --rust-hover: #e0662b;
+  --rust: #8b3a1a;
+  --rust-light: #9c4a1f;
+  --rust-hover: #6e2e14;
+  --rust-text: #b85c2c;
+  --rust-link: #c87840;
   --cream: #f1e7d3;
   --cream-dim: #c6beae;
   --line: rgba(241, 231, 211, 0.16);
@@ -235,7 +238,7 @@ figure {
   min-height: 3.5rem;
   padding: 0.75rem 1.25rem;
   border: 2px solid var(--rust);
-  background: var(--rust);
+  background: linear-gradient(180deg, var(--rust-light), var(--rust) 72%);
   color: var(--cream);
   font-family: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
   font-size: 1.7rem;
@@ -256,8 +259,8 @@ figure {
 .btn:hover,
 .btn:focus-visible {
   border-color: var(--rust-hover);
-  background: var(--rust-hover);
-  color: var(--ink);
+  background: linear-gradient(180deg, var(--rust), var(--rust-hover) 78%);
+  color: var(--cream);
 }
 
 .btn:active {
@@ -298,7 +301,7 @@ figure {
 .hero {
   padding: 1.6rem 0 2.25rem;
   background:
-    radial-gradient(ellipse 70% 80% at 0% 0%, rgba(196, 81, 28, 0.18), transparent 60%),
+    radial-gradient(ellipse 70% 80% at 0% 0%, rgba(139, 58, 26, 0.18), transparent 60%),
     var(--charcoal);
 }
 
@@ -324,7 +327,7 @@ figure {
 .hero h1 span {
   display: block;
   margin-top: 0.45rem;
-  color: var(--rust);
+  color: var(--rust-text);
   font-size: clamp(1.55rem, 5.4vw, 2.35rem);
   letter-spacing: 0.045em;
   line-height: 1;
@@ -356,7 +359,7 @@ figure {
 
 .text-link:hover,
 .text-link:focus-visible {
-  color: var(--rust-hover);
+  color: var(--rust-link);
 }
 
 .section {
@@ -374,7 +377,7 @@ figure {
 }
 
 .video--feature {
-  border-color: rgba(196, 81, 28, 0.7);
+  border-color: rgba(139, 58, 26, 0.7);
 }
 
 .video__media {
@@ -409,7 +412,7 @@ figure {
   width: 4.25rem;
   height: 4.25rem;
   border-radius: 50%;
-  background: var(--rust);
+  background: linear-gradient(180deg, var(--rust-light), var(--rust) 72%);
   color: var(--cream);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   transform: translate(-50%, -50%);
@@ -423,8 +426,8 @@ figure {
 
 .video__hit:hover .play,
 .video__hit:focus-visible .play {
-  background: var(--rust-hover);
-  color: var(--ink);
+  background: linear-gradient(180deg, var(--rust), var(--rust-hover) 78%);
+  color: var(--cream);
 }
 
 .video__body {
@@ -450,8 +453,8 @@ figure {
 
 .watch:hover,
 .watch:focus-visible {
-  color: var(--rust-hover);
-  border-bottom-color: var(--rust-hover);
+  color: var(--rust-link);
+  border-bottom-color: var(--rust-link);
 }
 
 .gallery {
@@ -530,13 +533,13 @@ figure {
 .social:focus-visible {
   border-color: var(--rust-hover);
   background: var(--rust-hover);
-  color: var(--ink);
+  color: var(--cream);
 }
 
 .subscribe-band {
   padding: 2.75rem 0;
   background:
-    linear-gradient(180deg, rgba(196, 81, 28, 0.14), transparent 42%),
+    linear-gradient(180deg, rgba(139, 58, 26, 0.14), transparent 42%),
     var(--panel);
   border-block: 1px solid var(--line);
   text-align: center;
