@@ -288,21 +288,11 @@ figure {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem;
-  padding: 0.7rem 0;
-  font-family: "Allerta Stencil", "Arial Narrow", sans-serif;
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  line-height: 1.35;
-  text-align: center;
-  text-transform: uppercase;
+  padding: 0.85rem 0;
 }
 
-.merch__dot {
-  width: 0.45rem;
-  height: 0.45rem;
-  flex: none;
-  background: var(--rust);
+.merch .btn {
+  min-width: 11rem;
 }
 
 .hero {
