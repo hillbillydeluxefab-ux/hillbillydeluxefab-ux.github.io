@@ -18,7 +18,11 @@ const SITE = {
 
   document.querySelectorAll('a[href^="http"]').forEach(function (el) {
     el.target = "_blank";
-    el.rel = "noopener noreferrer";
+    var rel = (el.getAttribute("rel") || "").split(/\s+/).filter(Boolean);
+    ["noopener", "noreferrer"].forEach(function (token) {
+      if (rel.indexOf(token) === -1) rel.push(token);
+    });
+    el.rel = rel.join(" ");
   });
 
   var current = null;
