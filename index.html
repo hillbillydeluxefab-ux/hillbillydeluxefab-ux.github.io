@@ -252,6 +252,32 @@
             </div>
           </article>
         </div>
+        <div class="shop-photos-block">
+          <p class="kicker" id="shop-photos-title">In the Shop</p>
+          <p class="shop-photos__caption">My Knipex pliers on real jobs around the shop.</p>
+          <ul class="shop-photos gallery-grid" aria-labelledby="shop-photos-title">
+            <li>
+              <button type="button" data-full="images/tools/shop/knipex-parts-tray.jpg" data-alt="Knipex Cobra XS pliers, safety glasses, and a smaller pair of pliers on a blue parts tray">
+                <img src="images/tools/shop/knipex-parts-tray-thumb.jpg" width="450" height="600" alt="Knipex Cobra XS pliers, safety glasses, and a smaller pair of pliers on a blue parts tray" loading="lazy" decoding="async">
+              </button>
+            </li>
+            <li>
+              <button type="button" data-full="images/tools/shop/knipex-equipment-job.jpg" data-alt="Knipex Mini Cobra pliers on a greasy equipment cover during a shop repair">
+                <img src="images/tools/shop/knipex-equipment-job-thumb.jpg" width="450" height="600" alt="Knipex Mini Cobra pliers on a greasy equipment cover during a shop repair" loading="lazy" decoding="async">
+              </button>
+            </li>
+            <li>
+              <button type="button" data-full="images/tools/shop/knipex-tool-cart.jpg" data-alt="Knipex Cobra XS pliers and safety glasses on a blue parts tray on a shop tool cart">
+                <img src="images/tools/shop/knipex-tool-cart-thumb.jpg" width="450" height="600" alt="Knipex Cobra XS pliers and safety glasses on a blue parts tray on a shop tool cart" loading="lazy" decoding="async">
+              </button>
+            </li>
+            <li>
+              <button type="button" data-full="images/tools/shop/knipex-under-vehicle.jpg" data-alt="Hand using Knipex Cobra XS pliers on a bolt under a vehicle in the shop">
+                <img src="images/tools/shop/knipex-under-vehicle-thumb.jpg" width="450" height="600" alt="Hand using Knipex Cobra XS pliers on a bolt under a vehicle in the shop" loading="lazy" decoding="async">
+              </button>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -305,6 +331,26 @@
     </div>
   </footer>
 
+  <dialog id="lightbox" aria-label="In the Shop photo">
+    <div class="lb">
+      <div class="lb__top">
+        <p class="lb__count" data-count></p>
+        <button class="lb__btn" type="button" data-close>Close</button>
+      </div>
+      <div class="lb__stage" data-stage>
+        <img data-photo alt="">
+      </div>
+      <div>
+        <p class="lb__caption" data-caption></p>
+        <div class="lb__nav">
+          <button class="lb__btn" type="button" data-prev>Prev</button>
+          <button class="lb__btn" type="button" data-next>Next</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
   <script src="main.js" defer></script>
+  <script src="gallery.js" defer></script>
 </body>
 </html>
