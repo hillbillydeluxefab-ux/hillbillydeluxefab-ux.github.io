@@ -27,6 +27,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/bebas-neue-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="images/logo-cream.webp" as="image">
+  <link rel="preload" href="images/giveaway-swag.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -67,6 +68,22 @@
       <path fill="currentColor" d="M8 5.2v13.6L19 12 8 5.2z"/>
     </symbol>
   </svg>
+
+  <section class="giveaway" aria-labelledby="giveaway-title">
+    <div class="giveaway__media">
+      <picture>
+        <source type="image/webp" srcset="images/giveaway-swag-800.webp 800w, images/giveaway-swag.webp 1280w" sizes="100vw">
+        <img src="images/giveaway-swag.jpg" srcset="images/giveaway-swag-800.jpg 800w, images/giveaway-swag.jpg 1280w" sizes="100vw" width="1280" height="720" alt="Hillbilly Deluxe hoodie, beanie, tumbler, and stickers">
+      </picture>
+    </div>
+    <div class="giveaway__copy">
+      <p class="giveaway__count">500</p>
+      <h2 class="giveaway__title" id="giveaway-title">SUBSCRIBER GIVEAWAY</h2>
+      <p class="giveaway__lede">Swag pack + stickers when we hit 500 on YouTube.<br><em>No purchase necessary.</em></p>
+      <a class="giveaway__btn" data-site="youtubeSubscribe" href="https://www.youtube.com/@hillbillydeluxefabrication?sub_confirmation=1" target="_blank" rel="noopener">SUBSCRIBE</a>
+      <p class="giveaway__fine">Actual apparel may vary from picture.</p>
+    </div>
+  </section>
 
   <header class="site-header">
     <div class="wrap">
